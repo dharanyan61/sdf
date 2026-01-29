@@ -7,9 +7,7 @@ from kivy.clock import Clock
 from kivy.core.audio import SoundLoader
 import webbrowser
 
-# ------------------------------
-# DATA (Simulated Backend)
-# ------------------------------
+
 
 FAMILY_CONTACTS = [
     {"name": "Father", "number": "+919876543210"},
